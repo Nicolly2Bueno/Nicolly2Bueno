@@ -1,16 +1,30 @@
-## Hi there 👋
+<img alt="Nicolly Bueno, estagiária de desenvolvimento" src="./assets/header.svg" width="100%">
 
-<!--
-**Nicolly2Bueno/Nicolly2Bueno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudo Desenvolvimento de Software Multiplataforma na **FATEC**, estou no último semestre.<br>
+Atualmente atuo como estagiária de desenvolvimento.
 
-Here are some ideas to get you started:
+### Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0f7b5f?style=for-the-badge&logo=flutter&logoColor=white"> <img alt="Dart" src="https://img.shields.io/badge/Dart-0f7b5f?style=for-the-badge&logo=dart&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-0f7b5f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMy41Ii8%2BPHBhdGggZD0iTTMgOHY0YzAgMiA0IDMuNTAwIDkgMy41MDBzOS0xLjUwMCA5LTMuNTAwVjhjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgOS41MDAgMyA4ek0zIDE1djRjMCAyIDQgMy41MDAgOSAzLjUwMHM5LTEuNTAwIDktMy41MDB2LTRjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgMTYuNTAwIDMgMTV6Ii8%2BPC9zdmc%2B&logoColor=white"> <img alt="Scrum" src="https://img.shields.io/badge/Scrum-0f7b5f?style=for-the-badge&logo=scrumalliance&logoColor=white"> <img alt="Requisitos" src="https://img.shields.io/badge/Requisitos-0f7b5f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQgMmgxMWw1IDV2MTVINHpNNy41MDAgMTB2Mmg5di0yek03LjUwMCAxNHYyaDl2LTJ6TTcuNTAwIDE4djJoNnYtMnoiLz48L3N2Zz4%3D&logoColor=white">
+
+Conhecimentos básicos
+
+<img alt="Java" src="https://img.shields.io/badge/Java-59636e?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-59636e?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-59636e?style=for-the-badge&logo=python&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-59636e?style=for-the-badge&logo=c&logoColor=white">
+
+### Projetos
+
+**[PI Odonto](https://github.com/Fantonio84/Projeto-Lab-Semestre-4)** (projeto em equipe)<br>
+Site full stack para um projeto social de odontologia, com cadastro de voluntários, doações e painel de gestão.<br>
+<sub>React · TypeScript · Node.js · Express · MongoDB · MySQL</sub>
+
+**[Guia de restaurantes](https://github.com/Nicolly2Bueno/restaurante-delivery)**<br>
+Aplicativo mobile para cadastro e navegação em um guia de restaurantes, com arquitetura MVVM.<br>
+<sub>Flutter · Dart</sub>
+
+**[Reserva de salas](https://github.com/Nicolly2Bueno/reserva-de-sala)**<br>
+Projeto da faculdade para reserva de salas, em desenvolvimento.<br>
+<sub>ASP.NET Core MVC · Entity Framework · SQL Server</sub>
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/nicolly-livino-19343129a/) · [andradenicolly967@gmail.com](mailto:andradenicolly967@gmail.com)
