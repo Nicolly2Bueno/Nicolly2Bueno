@@ -1,15 +1,16 @@
-<img alt="Nicolly Bueno, estagiária de desenvolvimento" src="./assets/header.svg" width="100%">
+<img alt="Nicolly Bueno, dev Flutter e Dart, estudante de DSM na FATEC" src="./assets/header.svg" width="100%">
 
-Estudo Desenvolvimento de Software Multiplataforma na **FATEC**, estou no último semestre.<br>
+Estudo Desenvolvimento de Software Multiplataforma na **FATEC**, estou no último semestre.
+
 Atualmente atuo como estagiária de desenvolvimento.
 
 ### Tecnologias
 
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-0f7b5f?style=for-the-badge&logo=flutter&logoColor=white"> <img alt="Dart" src="https://img.shields.io/badge/Dart-0f7b5f?style=for-the-badge&logo=dart&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-0f7b5f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMy41Ii8%2BPHBhdGggZD0iTTMgOHY0YzAgMiA0IDMuNTAwIDkgMy41MDBzOS0xLjUwMCA5LTMuNTAwVjhjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgOS41MDAgMyA4ek0zIDE1djRjMCAyIDQgMy41MDAgOSAzLjUwMHM5LTEuNTAwIDktMy41MDB2LTRjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgMTYuNTAwIDMgMTV6Ii8%2BPC9zdmc%2B&logoColor=white"> <img alt="Scrum" src="https://img.shields.io/badge/Scrum-0f7b5f?style=for-the-badge&logo=scrumalliance&logoColor=white"> <img alt="Requisitos" src="https://img.shields.io/badge/Requisitos-0f7b5f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQgMmgxMWw1IDV2MTVINHpNNy41MDAgMTB2Mmg5di0yek03LjUwMCAxNHYyaDl2LTJ6TTcuNTAwIDE4djJoNnYtMnoiLz48L3N2Zz4%3D&logoColor=white">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-6d28d9?style=for-the-badge&logo=flutter&logoColor=white"> <img alt="Dart" src="https://img.shields.io/badge/Dart-6d28d9?style=for-the-badge&logo=dart&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-6d28d9?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMy41Ii8%2BPHBhdGggZD0iTTMgOHY0YzAgMiA0IDMuNTAwIDkgMy41MDBzOS0xLjUwMCA5LTMuNTAwVjhjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgOS41MDAgMyA4ek0zIDE1djRjMCAyIDQgMy41MDAgOSAzLjUwMHM5LTEuNTAwIDktMy41MDB2LTRjLTIgMS41MDAtNSAyLjMwMC05IDIuMzAwUzUgMTYuNTAwIDMgMTV6Ii8%2BPC9zdmc%2B&logoColor=white"> <img alt="Scrum" src="https://img.shields.io/badge/Scrum-6d28d9?style=for-the-badge&logo=scrumalliance&logoColor=white"> <img alt="Requisitos" src="https://img.shields.io/badge/Requisitos-6d28d9?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQgMmgxMWw1IDV2MTVINHpNNy41MDAgMTB2Mmg5di0yek03LjUwMCAxNHYyaDl2LTJ6TTcuNTAwIDE4djJoNnYtMnoiLz48L3N2Zz4%3D&logoColor=white">
 
 Conhecimentos básicos
 
-<img alt="Java" src="https://img.shields.io/badge/Java-59636e?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-59636e?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-59636e?style=for-the-badge&logo=python&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-59636e?style=for-the-badge&logo=c&logoColor=white">
+<img alt="Java" src="https://img.shields.io/badge/Java-4b4460?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-4b4460?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-4b4460?style=for-the-badge&logo=python&logoColor=white"> <img alt="C" src="https://img.shields.io/badge/C-4b4460?style=for-the-badge&logo=c&logoColor=white">
 
 ### Projetos
 
